@@ -19,9 +19,8 @@
 
 The table below shows all supplemental materials. All sheets in Tables S1-S6 are arranged in the order shown in this table.
 
-<img width="9524" height="6735" alt="Inventory of supplemental materials_01" src="https://github.com/user-attachments/assets/6836f45e-7b3a-4402-8eb8-102fe4568ae5" />
+<img width="4762" height="3850" alt="Inventory of supplemental materials" src="https://github.com/user-attachments/assets/34fd71a0-f0be-4f4b-8ede-37cfeb14e384" />
 
-<img width="9524" height="6735" alt="Inventory of supplemental materials_02" src="https://github.com/user-attachments/assets/2ac26f48-5d7a-42f3-8727-18f38f1c2e8a" />
 
 
 All supplemental materials are provided in the GitHub repository (https://github.com/Orange-1212/3E-framework-to-develop-DKBs).
